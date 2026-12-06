@@ -1,9 +1,9 @@
 import 'dart:async';
 
+import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import 'config/firebase_env.dart';
 import 'repositories/bookmark_repository.dart';
 import 'repositories/firestore_bookmark_repository.dart';
 import 'services/camera_color_sampler.dart';
@@ -21,7 +21,9 @@ Future<void> main() async {
 
 Future<void> _tryInitializeFirebase() async {
   try {
-    await FirebaseEnv.initializeFirebase();
+    if (Firebase.apps.isEmpty) {
+      await Firebase.initializeApp();
+    }
   } catch (_) {
     // Initialization errors are surfaced lazily by FirestoreBookmarkRepository
     // so CatalogViewModel can expose an error state and retry.

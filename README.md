@@ -1,17 +1,6 @@
 # mpx
 
-A new Flutter project.
+Color Scan
 
-## Getting Started
+QR codes are the most widely used solution for bridging physical locations to digital data. The issue is that they take time to set up and link to data, which keeps people from bridging their personal knowledge and notes from digital to the physical world. Color Scan utilzies color to create simple "QR codes" that allows anyone with a marker to create a quick "QR code" for their own personal use. This is great if someone mentions a website they like; you simply pick a color around you, scan it, and associate that color to the website, so the next time you see or create that color, it's a straight shot to the referenced website or knowledge you linked the color to. In the app, you can also see your whole color lbrary, where you can edit and delete the associated data. 
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.

@@ -2,9 +2,9 @@ import 'dart:async';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
+import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/foundation.dart';
 
-import '../config/firebase_env.dart';
 import '../models/color_bookmark.dart';
 import 'bookmark_repository.dart';
 
@@ -72,8 +72,11 @@ class FirestoreBookmarkRepository implements BookmarkRepository {
   Future<void>? _pendingInit;
   Future<String>? _pendingSignIn;
 
-  static Future<void> _defaultEnsureInitialized() =>
-      FirebaseEnv.initializeFirebase();
+  static Future<void> _defaultEnsureInitialized() async {
+    if (Firebase.apps.isEmpty) {
+      await Firebase.initializeApp();
+    }
+  }
 
   FirebaseAuth _resolveAuth() => _auth ?? FirebaseAuth.instance;
 
