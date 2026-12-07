@@ -1,15 +1,23 @@
-# mpx
+# **mpx**
 
-Color Scan
+**Color Scan**
 
 QR codes are the most widely used solution for bridging physical locations to digital data. The issue is that they take time to set up and link to data, which keeps people from bridging their personal knowledge and notes from digital to the physical world. Color Scan utilizies color to create simple "QR codes" that allows anyone with a marker to create a quick "QR code" for their own personal use. This is great if someone mentions a website they like; you simply pick a color around you, scan it, and associate that color to the website, so the next time you see or create that color, it's a straight shot to the referenced website or knowledge you linked the color to. In the app, you can also see your whole color library, where you can edit the associated data. 
 
+## **Screenshots**
 
-
+![Color Scan screen](./images/ss1.png)
+![Color Bookmark screen](./images/ss2.png)
+![My colors library](./images/ss3.png)
 
 ![Screenshot](./images/MVVM.png)
 
-Firebase services used:
+Advanced features:
+
+    1. Hardware Interaction (Camera): Uses the device camera via the camera plugin (CameraColorSampler).
+    2. Animation: Smoothly animated "My colors" expandable bottom sheet 
+
+**Firebase services used:**
 
     Firebase Authentication: Silent anonymous sign-on (signInAnonymously) so each device gets a unique uid without a login screen.
 
@@ -19,11 +27,11 @@ Firebase services used:
 
 
 
-Other Flutter Plugins
+**Other Flutter Plugins**
     camera
     URL launcher
 
-Dependencies (pubspec.yaml)
+**Dependencies (pubspec.yaml)**
     provider (^6.1.5+1)
     camera (^0.12.2) 
     image (^4.13.1) 
@@ -34,34 +42,34 @@ Dependencies (pubspec.yaml)
     cupertino_icons (^1.0.8) 
     Dev dependencies: flutter_test, flutter_lints (^6.0.0)
 
-Run the app:
-
-    
+**Run the app:**
 
 
-Flutter SDK (3.47+ / Dart ^3.13.2)
+**Flutter SDK (3.47+ / Dart ^3.13.2)**
     iOS: macOS + Xcode 
     Android: Android Studio
     A physical iPhone/Android device (or emulator with a virtual camera) to actually scan colors
 
 
-    For IOS
+    **For IOS**
         Must set team in xcode under Signing & Capabilities
 
 
-Firebase Setup: create a Firebase project with Authentication -> Anonymous and Cloud Firestore enabled, and deploy firestore.rules
+**Firebase Setup:** create a Firebase project with Authentication -> Anonymous and Cloud Firestore enabled, and deploy firestore.rules
 
     Place google-services.json in android/app/ (for Android)
     Place GoogleService-Info.plist in ios/Runner/ (for iOS)
 
-Commands
+**Commands**
 
     git clone https://github.com/1N4B0M9/MPX.git
     cd MPX
     flutter pub get
+
+    NOTE: Need to run on iphone as it has camera
     flutter run -d <device> 
 
-Testing 
+**Testing**
     flutter test 
     flutter analyze
 
