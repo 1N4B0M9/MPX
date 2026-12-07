@@ -46,13 +46,15 @@ Advanced features:
 
 
 **Flutter SDK (3.47+ / Dart ^3.13.2)**
-    iOS: macOS + Xcode 
+    iOS: macOS + Xcode + CocoaPods (iOS 15.0+)
     Android: Android Studio
     A physical iPhone/Android device (or emulator with a virtual camera) to actually scan colors
 
 
     **For IOS**
-        Must set team in xcode under Signing & Capabilities
+        Open `ios/Runner.xcworkspace` in Xcode
+        Under Runner -> Signing & Capabilities, select your Team and set a unique Bundle Identifier
+        On the iPhone, enable Developer Mode (Settings -> Privacy & Security -> Developer Mode) and trust the developer certificate (Settings -> General -> VPN & Device Management)
 
 
 **Firebase Setup:** create a Firebase project with Authentication -> Anonymous and Cloud Firestore enabled, and deploy firestore.rules
