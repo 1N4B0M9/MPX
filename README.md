@@ -57,6 +57,8 @@ Advanced features:
 
 **Firebase Setup:** create a Firebase project with Authentication -> Anonymous and Cloud Firestore enabled, and deploy firestore.rules
 
+NOTE: These were uploaded in canvas
+
     Place google-services.json in android/app/ (for Android)
     Place GoogleService-Info.plist in ios/Runner/ (for iOS)
 
